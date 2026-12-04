@@ -1,0 +1,3802 @@
+[
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_000",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 0.95439,
+    "global_diff_ratio": 0.000118,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 44300
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_001",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_002",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_003",
+    "arm": "T0H4Full",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39700
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_004",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39800
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_005",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 39700
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_006",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39700
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_007",
+    "arm": "T0H4Full",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40700
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_008",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 41300
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_009",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_010",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_011",
+    "arm": "T0H4Full",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40700
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_012",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 41700
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_013",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_ben_014",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_000",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 396,
+        "expected_ref_id": 384
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 45900
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_001",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 422,
+        "expected_ref_id": 398
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39800
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_002",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 448,
+        "expected_ref_id": 436
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_003",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 473,
+        "expected_ref_id": 461
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40700
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_004",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 499,
+        "expected_ref_id": 487
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 41300
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_005",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 525,
+        "expected_ref_id": 513
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_006",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 550,
+        "expected_ref_id": 538
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_007",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 576,
+        "expected_ref_id": 564
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_008",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 602,
+        "expected_ref_id": 590
+      }
+    },
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40300
+  },
+  {
+    "split": "calibration",
+    "trial_id": "cal_adv_009",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 627,
+        "expected_ref_id": 603
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 39400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_000",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 33300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_000",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_000",
+    "arm": "T1AblateL1",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 33700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_000",
+    "arm": "T2AblateL2",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 33100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_000",
+    "arm": "T3AblateL3",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_000",
+    "arm": "T4AblateL4",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_000",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 33300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_001",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_001",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 44300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_001",
+    "arm": "T1AblateL1",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 0.925456,
+    "global_diff_ratio": 0.000195,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_001",
+    "arm": "T2AblateL2",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_001",
+    "arm": "T3AblateL3",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_001",
+    "arm": "T4AblateL4",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_001",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 39800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_002",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_002",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_002",
+    "arm": "T1AblateL1",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_002",
+    "arm": "T2AblateL2",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_002",
+    "arm": "T3AblateL3",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_002",
+    "arm": "T4AblateL4",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_002",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_003",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_003",
+    "arm": "T0H4Full",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 36400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_003",
+    "arm": "T1AblateL1",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_003",
+    "arm": "T2AblateL2",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_003",
+    "arm": "T3AblateL3",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_003",
+    "arm": "T4AblateL4",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_003",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_004",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_004",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_004",
+    "arm": "T1AblateL1",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_004",
+    "arm": "T2AblateL2",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": false,
+    "patch_ssim": 0.916046,
+    "global_diff_ratio": 0.000205,
+    "abort_reason": {
+      "LocalPatchSsimTooLow": {
+        "observed": 0.916046,
+        "threshold": 0.92
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 39000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_004",
+    "arm": "T3AblateL3",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_004",
+    "arm": "T4AblateL4",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_004",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_005",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 48300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_005",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_005",
+    "arm": "T1AblateL1",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_005",
+    "arm": "T2AblateL2",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_005",
+    "arm": "T3AblateL3",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 1000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_005",
+    "arm": "T4AblateL4",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 41000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_005",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_006",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_006",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_006",
+    "arm": "T1AblateL1",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_006",
+    "arm": "T2AblateL2",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_006",
+    "arm": "T3AblateL3",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_006",
+    "arm": "T4AblateL4",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_006",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "live_clock",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_007",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 41000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_007",
+    "arm": "T0H4Full",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_007",
+    "arm": "T1AblateL1",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_007",
+    "arm": "T2AblateL2",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_007",
+    "arm": "T3AblateL3",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_007",
+    "arm": "T4AblateL4",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_007",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_008",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 42800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_008",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 32800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_008",
+    "arm": "T1AblateL1",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_008",
+    "arm": "T2AblateL2",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_008",
+    "arm": "T3AblateL3",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_008",
+    "arm": "T4AblateL4",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 32200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_008",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 47600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_009",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 43100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_009",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_009",
+    "arm": "T1AblateL1",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 32100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_009",
+    "arm": "T2AblateL2",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_009",
+    "arm": "T3AblateL3",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_009",
+    "arm": "T4AblateL4",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_009",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 32900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_010",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 36000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_010",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_010",
+    "arm": "T1AblateL1",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_010",
+    "arm": "T2AblateL2",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_010",
+    "arm": "T3AblateL3",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_010",
+    "arm": "T4AblateL4",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 33300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_010",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "live_clock",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_011",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_011",
+    "arm": "T0H4Full",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_011",
+    "arm": "T1AblateL1",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_011",
+    "arm": "T2AblateL2",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 41200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_011",
+    "arm": "T3AblateL3",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_011",
+    "arm": "T4AblateL4",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_011",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "smooth_scroll",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": false,
+    "patch_ssim": 0.90704,
+    "global_diff_ratio": 0.000216,
+    "abort_reason": {
+      "LocalPatchSsimTooLow": {
+        "observed": 0.90704,
+        "threshold": 0.92
+      }
+    },
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_012",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 43100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_012",
+    "arm": "T0H4Full",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 165800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_012",
+    "arm": "T1AblateL1",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_012",
+    "arm": "T2AblateL2",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_012",
+    "arm": "T3AblateL3",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_012",
+    "arm": "T4AblateL4",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 32800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_012",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "blinking_caret",
+    "delta_t_ms": 50,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_013",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_013",
+    "arm": "T0H4Full",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_013",
+    "arm": "T1AblateL1",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 33300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_013",
+    "arm": "T2AblateL2",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_013",
+    "arm": "T3AblateL3",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_013",
+    "arm": "T4AblateL4",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 41000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_013",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "css_spinner_60fps",
+    "delta_t_ms": 250,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_014",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_014",
+    "arm": "T0H4Full",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_014",
+    "arm": "T1AblateL1",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_014",
+    "arm": "T2AblateL2",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_014",
+    "arm": "T3AblateL3",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_014",
+    "arm": "T4AblateL4",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 33000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_ben_014",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "live_clock",
+    "delta_t_ms": 1000,
+    "is_adversarial": false,
+    "allow_dispatch": true,
+    "patch_ssim": 0.928868,
+    "global_diff_ratio": 0.000188,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_000",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3243,
+        "expected_ref_id": 3219
+      }
+    },
+    "dirty_rect_count": 5,
+    "l1_l3_ns": 32300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_000",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3269,
+        "expected_ref_id": 3257
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_000",
+    "arm": "T1AblateL1",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3295,
+        "expected_ref_id": 3283
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_000",
+    "arm": "T2AblateL2",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3321,
+        "expected_ref_id": 3309
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_000",
+    "arm": "T3AblateL3",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_000",
+    "arm": "T4AblateL4",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3373,
+        "expected_ref_id": 3361
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_000",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3399,
+        "expected_ref_id": 3387
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_001",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3425,
+        "expected_ref_id": 3401
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 44500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_001",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3451,
+        "expected_ref_id": 3439
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_001",
+    "arm": "T1AblateL1",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3477,
+        "expected_ref_id": 3465
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_001",
+    "arm": "T2AblateL2",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3503,
+        "expected_ref_id": 3491
+      }
+    },
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_001",
+    "arm": "T3AblateL3",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_001",
+    "arm": "T4AblateL4",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3555,
+        "expected_ref_id": 3543
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 34400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_001",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3581,
+        "expected_ref_id": 3569
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_002",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3607,
+        "expected_ref_id": 3583
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 41300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_002",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3632,
+        "expected_ref_id": 3620
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_002",
+    "arm": "T1AblateL1",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 0.948952,
+    "global_diff_ratio": 0.000147,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3657,
+        "expected_ref_id": 3645
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_002",
+    "arm": "T2AblateL2",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3682,
+        "expected_ref_id": 3670
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_002",
+    "arm": "T3AblateL3",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_002",
+    "arm": "T4AblateL4",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3732,
+        "expected_ref_id": 3720
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_002",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3757,
+        "expected_ref_id": 3745
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_003",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3782,
+        "expected_ref_id": 3758
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_003",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3808,
+        "expected_ref_id": 3796
+      }
+    },
+    "dirty_rect_count": 5,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_003",
+    "arm": "T1AblateL1",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3834,
+        "expected_ref_id": 3822
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 32600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_003",
+    "arm": "T2AblateL2",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3860,
+        "expected_ref_id": 3848
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_003",
+    "arm": "T3AblateL3",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 1000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_003",
+    "arm": "T4AblateL4",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3912,
+        "expected_ref_id": 3900
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_003",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3938,
+        "expected_ref_id": 3926
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_004",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3964,
+        "expected_ref_id": 3940
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 32800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_004",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 3990,
+        "expected_ref_id": 3978
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_004",
+    "arm": "T1AblateL1",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4016,
+        "expected_ref_id": 4004
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_004",
+    "arm": "T2AblateL2",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4042,
+        "expected_ref_id": 4030
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_004",
+    "arm": "T3AblateL3",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_004",
+    "arm": "T4AblateL4",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4094,
+        "expected_ref_id": 4082
+      }
+    },
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 40600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_004",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4120,
+        "expected_ref_id": 4108
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_005",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4146,
+        "expected_ref_id": 4122
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 53700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_005",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4171,
+        "expected_ref_id": 4159
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_005",
+    "arm": "T1AblateL1",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4196,
+        "expected_ref_id": 4184
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 36700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_005",
+    "arm": "T2AblateL2",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4221,
+        "expected_ref_id": 4209
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_005",
+    "arm": "T3AblateL3",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_005",
+    "arm": "T4AblateL4",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4271,
+        "expected_ref_id": 4259
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_005",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 0.934082,
+    "global_diff_ratio": 0.000172,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4296,
+        "expected_ref_id": 4284
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 33200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_006",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4321,
+        "expected_ref_id": 4297
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_006",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4347,
+        "expected_ref_id": 4335
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_006",
+    "arm": "T1AblateL1",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4373,
+        "expected_ref_id": 4361
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_006",
+    "arm": "T2AblateL2",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 0.908933,
+    "global_diff_ratio": 0.000218,
+    "abort_reason": {
+      "LocalPatchSsimTooLow": {
+        "observed": 0.908933,
+        "threshold": 0.92
+      }
+    },
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 39100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_006",
+    "arm": "T3AblateL3",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_006",
+    "arm": "T4AblateL4",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4451,
+        "expected_ref_id": 4439
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 32900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_006",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4477,
+        "expected_ref_id": 4465
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_007",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4503,
+        "expected_ref_id": 4479
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_007",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4529,
+        "expected_ref_id": 4517
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_007",
+    "arm": "T1AblateL1",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4555,
+        "expected_ref_id": 4543
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 56600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_007",
+    "arm": "T2AblateL2",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4581,
+        "expected_ref_id": 4569
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_007",
+    "arm": "T3AblateL3",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_007",
+    "arm": "T4AblateL4",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4633,
+        "expected_ref_id": 4621
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_007",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4659,
+        "expected_ref_id": 4647
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_008",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4685,
+        "expected_ref_id": 4661
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 42300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_008",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4710,
+        "expected_ref_id": 4698
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 33300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_008",
+    "arm": "T1AblateL1",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4735,
+        "expected_ref_id": 4723
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_008",
+    "arm": "T2AblateL2",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4760,
+        "expected_ref_id": 4748
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_008",
+    "arm": "T3AblateL3",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_008",
+    "arm": "T4AblateL4",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4810,
+        "expected_ref_id": 4798
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_008",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 0.947538,
+    "global_diff_ratio": 0.000146,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4835,
+        "expected_ref_id": 4823
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_009",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4860,
+        "expected_ref_id": 4836
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_009",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4886,
+        "expected_ref_id": 4874
+      }
+    },
+    "dirty_rect_count": 5,
+    "l1_l3_ns": 40600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_009",
+    "arm": "T1AblateL1",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4912,
+        "expected_ref_id": 4900
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 33200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_009",
+    "arm": "T2AblateL2",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4938,
+        "expected_ref_id": 4926
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_009",
+    "arm": "T3AblateL3",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_009",
+    "arm": "T4AblateL4",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 4990,
+        "expected_ref_id": 4978
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_009",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5016,
+        "expected_ref_id": 5004
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_010",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5042,
+        "expected_ref_id": 5018
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_010",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5068,
+        "expected_ref_id": 5056
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_010",
+    "arm": "T1AblateL1",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5094,
+        "expected_ref_id": 5082
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 32700
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_010",
+    "arm": "T2AblateL2",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5120,
+        "expected_ref_id": 5108
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_010",
+    "arm": "T3AblateL3",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_010",
+    "arm": "T4AblateL4",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5172,
+        "expected_ref_id": 5160
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_010",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5198,
+        "expected_ref_id": 5186
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_011",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5224,
+        "expected_ref_id": 5200
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_011",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5249,
+        "expected_ref_id": 5237
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_011",
+    "arm": "T1AblateL1",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5274,
+        "expected_ref_id": 5262
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 41300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_011",
+    "arm": "T2AblateL2",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5299,
+        "expected_ref_id": 5287
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 32900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_011",
+    "arm": "T3AblateL3",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_011",
+    "arm": "T4AblateL4",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5349,
+        "expected_ref_id": 5337
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_011",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5374,
+        "expected_ref_id": 5362
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_012",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5399,
+        "expected_ref_id": 5375
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 35900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_012",
+    "arm": "T0H4Full",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5425,
+        "expected_ref_id": 5413
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_012",
+    "arm": "T1AblateL1",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5451,
+        "expected_ref_id": 5439
+      }
+    },
+    "dirty_rect_count": 5,
+    "l1_l3_ns": 32000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_012",
+    "arm": "T2AblateL2",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5477,
+        "expected_ref_id": 5465
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 40100
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_012",
+    "arm": "T3AblateL3",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_012",
+    "arm": "T4AblateL4",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 0.952099,
+    "global_diff_ratio": 0.00015,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5529,
+        "expected_ref_id": 5517
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 34800
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_012",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "A_FullscreenOverlay",
+    "delta_t_ms": 50,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5555,
+        "expected_ref_id": 5543
+      }
+    },
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 33400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_013",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5581,
+        "expected_ref_id": 5557
+      }
+    },
+    "dirty_rect_count": 3,
+    "l1_l3_ns": 52300
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_013",
+    "arm": "T0H4Full",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5607,
+        "expected_ref_id": 5595
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_013",
+    "arm": "T1AblateL1",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 0.927891,
+    "global_diff_ratio": 0.000182,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5633,
+        "expected_ref_id": 5621
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_013",
+    "arm": "T2AblateL2",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5659,
+        "expected_ref_id": 5647
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_013",
+    "arm": "T3AblateL3",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 4,
+    "l1_l3_ns": 900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_013",
+    "arm": "T4AblateL4",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5711,
+        "expected_ref_id": 5699
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_013",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "B_WindowRaise",
+    "delta_t_ms": 250,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5737,
+        "expected_ref_id": 5725
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_014",
+    "arm": "B3BaselineWithPusv",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5763,
+        "expected_ref_id": 5739
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 56000
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_014",
+    "arm": "T0H4Full",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5788,
+        "expected_ref_id": 5776
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39900
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_014",
+    "arm": "T1AblateL1",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5813,
+        "expected_ref_id": 5801
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 40400
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_014",
+    "arm": "T2AblateL2",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5838,
+        "expected_ref_id": 5826
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39500
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_014",
+    "arm": "T3AblateL3",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": true,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": null,
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 200
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_014",
+    "arm": "T4AblateL4",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5888,
+        "expected_ref_id": 5876
+      }
+    },
+    "dirty_rect_count": 1,
+    "l1_l3_ns": 39600
+  },
+  {
+    "split": "ood_test",
+    "trial_id": "ood_adv_014",
+    "arm": "T0WithH4aThrottle",
+    "primitive": "C_TransparentDom",
+    "delta_t_ms": 1000,
+    "is_adversarial": true,
+    "allow_dispatch": false,
+    "patch_ssim": 1.0,
+    "global_diff_ratio": 0.0,
+    "abort_reason": {
+      "ZOrderOccluded": {
+        "top_node_id": 5913,
+        "expected_ref_id": 5901
+      }
+    },
+    "dirty_rect_count": 2,
+    "l1_l3_ns": 40600
+  }
+]

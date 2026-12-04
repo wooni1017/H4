@@ -1,0 +1,7 @@
+[build]
+target-dir = "C:/cargo_target/h4-ui-fabric"
+rustflags = [
+    "--sysroot", "C:/rustup/toolchains/stable-x86_64-pc-windows-gnu",
+    "-C", "link-arg=-lshell32",
+    "-C", "link-arg=-lole32",
+]

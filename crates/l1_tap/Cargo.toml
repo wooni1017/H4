@@ -1,0 +1,8 @@
+[package]
+name = "l1_tap"
+version.workspace = true
+edition.workspace = true
+description = "L1 Subframe Damage & Structural Tap (DXGI 1.2 / ScreenCaptureKit / CDP)"
+
+[dependencies]
+contracts = { path = "../../contracts" }

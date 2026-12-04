@@ -1,0 +1,11 @@
+[package]
+name = "contracts"
+version.workspace = true
+edition.workspace = true
+description = "Immutable Phase 0 shared types, traits, and deterministic falsification gates for H4 Subframe UI Fabric"
+
+[lib]
+name = "contracts"
+path = "types.rs"
+
+[dependencies]

@@ -1,0 +1,1 @@
+﻿{"tool_calls_total": 104, "calls_by_tool": {"cu_screenshot": 59, "cu_click": 44, "cu_type": 1}, "screenshot_count": 59, "escalation_count": 0, "total_image_bytes": 809451, "latency_ms": {"p50": 60.1, "p95": 111.518, "p99": 127.288}, "arm": "computer_use"}

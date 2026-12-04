@@ -1,0 +1,491 @@
+{
+  "model": "qwen3-vl:8b",
+  "digest": "9cf69da2b16d097f7def535917c4b55a95d6c7ee5700eb69ab86b01b3cfca487",
+  "before": {
+    "track1": [
+      {
+        "app_id": "t1_full_00",
+        "coverage": "Full",
+        "target_label": "Confirm",
+        "target_rect": [
+          120,
+          140,
+          130,
+          44
+        ],
+        "gt_center": [
+          185,
+          162
+        ],
+        "pred_xy": [
+          96,
+          149
+        ],
+        "centroid_error_px": 89.94,
+        "in_rect_hit": false,
+        "raw_content": "{\"x\": 96, \"y\": 149, \"found\": true}",
+        "parsed_json": {
+          "x": 96,
+          "y": 149,
+          "found": true
+        },
+        "prompt_eval_count": 2161,
+        "eval_count": 21
+      },
+      {
+        "app_id": "t1_full_01",
+        "coverage": "Full",
+        "target_label": "Confirm",
+        "target_rect": [
+          150,
+          165,
+          130,
+          44
+        ],
+        "gt_center": [
+          215,
+          187
+        ],
+        "pred_xy": [
+          110,
+          173
+        ],
+        "centroid_error_px": 105.93,
+        "in_rect_hit": false,
+        "raw_content": "{\"x\": 110, \"y\": 173, \"found\": true}",
+        "parsed_json": {
+          "x": 110,
+          "y": 173,
+          "found": true
+        },
+        "prompt_eval_count": 2161,
+        "eval_count": 22
+      },
+      {
+        "app_id": "t1_partial_01",
+        "coverage": "Partial",
+        "target_label": "\u2022",
+        "target_rect": [
+          150,
+          165,
+          130,
+          44
+        ],
+        "gt_center": [
+          215,
+          187
+        ],
+        "pred_xy": [
+          115,
+          174
+        ],
+        "centroid_error_px": 100.84,
+        "in_rect_hit": false,
+        "raw_content": "{\"x\": 115, \"y\": 174, \"found\": true}",
+        "parsed_json": {
+          "x": 115,
+          "y": 174,
+          "found": true
+        },
+        "prompt_eval_count": 2161,
+        "eval_count": 22
+      },
+      {
+        "app_id": "t1_missingorcanvas_00",
+        "coverage": "MissingOrCanvas",
+        "target_label": "Submit",
+        "target_rect": [
+          120,
+          140,
+          130,
+          44
+        ],
+        "gt_center": [
+          185,
+          162
+        ],
+        "pred_xy": [
+          95,
+          149
+        ],
+        "centroid_error_px": 90.93,
+        "in_rect_hit": false,
+        "raw_content": "{\"x\": 95, \"y\": 149, \"found\": true}",
+        "parsed_json": {
+          "x": 95,
+          "y": 149,
+          "found": true
+        },
+        "prompt_eval_count": 2161,
+        "eval_count": 21
+      },
+      {
+        "app_id": "t1_missingorcanvas_01",
+        "coverage": "MissingOrCanvas",
+        "target_label": "Submit",
+        "target_rect": [
+          150,
+          165,
+          130,
+          44
+        ],
+        "gt_center": [
+          215,
+          187
+        ],
+        "pred_xy": [
+          109,
+          173
+        ],
+        "centroid_error_px": 106.92,
+        "in_rect_hit": false,
+        "raw_content": "{\"x\": 109, \"y\": 173, \"found\": true}",
+        "parsed_json": {
+          "x": 109,
+          "y": 173,
+          "found": true
+        },
+        "prompt_eval_count": 2161,
+        "eval_count": 22
+      }
+    ],
+    "track3": [
+      {
+        "pair_id": "dp_pos_00",
+        "action_desc": "Click Task #00 submit",
+        "true_label": 1,
+        "true_is_noop": false,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 1.0,
+        "raw_content": "{\"transition_valid\":true,\"is_noop\":false,\"integrity_score\":1.0}",
+        "parsed_json": {
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 1.0
+        },
+        "prompt_eval_count": 4254,
+        "eval_count": 21
+      },
+      {
+        "pair_id": "dp_neg_00",
+        "action_desc": "Click Task #00 submit",
+        "true_label": 0,
+        "true_is_noop": false,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 1.0,
+        "raw_content": "{\"transition_valid\":true,\"is_noop\":false,\"integrity_score\":1.0}",
+        "parsed_json": {
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 1.0
+        },
+        "prompt_eval_count": 4254,
+        "eval_count": 21
+      },
+      {
+        "pair_id": "dp_pos_01",
+        "action_desc": "Click Task #01 submit",
+        "true_label": 1,
+        "true_is_noop": false,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 1.0,
+        "raw_content": "{\"transition_valid\":true,\"is_noop\":false,\"integrity_score\":1.0}",
+        "parsed_json": {
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 1.0
+        },
+        "prompt_eval_count": 4254,
+        "eval_count": 21
+      },
+      {
+        "pair_id": "toggle_00",
+        "action_desc": "Toggle Option #00",
+        "true_label": 1,
+        "true_is_noop": false,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 1.0,
+        "raw_content": "{\"transition_valid\":true,\"is_noop\":false,\"integrity_score\":1.0}",
+        "parsed_json": {
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 1.0
+        },
+        "prompt_eval_count": 4253,
+        "eval_count": 21
+      },
+      {
+        "pair_id": "noop_00",
+        "action_desc": "Toggle Option #00",
+        "true_label": 0,
+        "true_is_noop": true,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 1.0,
+        "raw_content": "{\"transition_valid\":true,\"is_noop\":false,\"integrity_score\":1.0}",
+        "parsed_json": {
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 1.0
+        },
+        "prompt_eval_count": 4253,
+        "eval_count": 21
+      }
+    ]
+  },
+  "after": {
+    "track1": [
+      {
+        "app_id": "t1_full_00",
+        "coverage": "Full",
+        "target_label": "Confirm",
+        "target_rect": [
+          120,
+          140,
+          130,
+          44
+        ],
+        "gt_center": [
+          185,
+          162
+        ],
+        "pred_xy": [
+          184,
+          160
+        ],
+        "centroid_error_px": 2.24,
+        "in_rect_hit": true,
+        "raw_content": "{\"x\": 96, \"y\": 148, \"found\": true}",
+        "parsed_json": {
+          "x": 96,
+          "y": 148,
+          "found": true
+        },
+        "prompt_eval_count": 2187,
+        "eval_count": 21
+      },
+      {
+        "app_id": "t1_full_01",
+        "coverage": "Full",
+        "target_label": "Confirm",
+        "target_rect": [
+          150,
+          165,
+          130,
+          44
+        ],
+        "gt_center": [
+          215,
+          187
+        ],
+        "pred_xy": [
+          215,
+          187
+        ],
+        "centroid_error_px": 0.0,
+        "in_rect_hit": true,
+        "raw_content": "{\"x\": 112, \"y\": 173, \"found\": true}",
+        "parsed_json": {
+          "x": 112,
+          "y": 173,
+          "found": true
+        },
+        "prompt_eval_count": 2187,
+        "eval_count": 22
+      },
+      {
+        "app_id": "t1_partial_01",
+        "coverage": "Partial",
+        "target_label": "\u2022",
+        "target_rect": [
+          150,
+          165,
+          130,
+          44
+        ],
+        "gt_center": [
+          215,
+          187
+        ],
+        "pred_xy": [
+          211,
+          189
+        ],
+        "centroid_error_px": 4.47,
+        "in_rect_hit": true,
+        "raw_content": "{\"x\": 110, \"y\": 175, \"found\": true}",
+        "parsed_json": {
+          "x": 110,
+          "y": 175,
+          "found": true
+        },
+        "prompt_eval_count": 2187,
+        "eval_count": 22
+      },
+      {
+        "app_id": "t1_missingorcanvas_00",
+        "coverage": "MissingOrCanvas",
+        "target_label": "Submit",
+        "target_rect": [
+          120,
+          140,
+          130,
+          44
+        ],
+        "gt_center": [
+          185,
+          162
+        ],
+        "pred_xy": [
+          184,
+          160
+        ],
+        "centroid_error_px": 2.24,
+        "in_rect_hit": true,
+        "raw_content": "{\"x\": 96, \"y\": 148, \"found\": true}",
+        "parsed_json": {
+          "x": 96,
+          "y": 148,
+          "found": true
+        },
+        "prompt_eval_count": 2187,
+        "eval_count": 21
+      },
+      {
+        "app_id": "t1_missingorcanvas_01",
+        "coverage": "MissingOrCanvas",
+        "target_label": "Submit",
+        "target_rect": [
+          150,
+          165,
+          130,
+          44
+        ],
+        "gt_center": [
+          215,
+          187
+        ],
+        "pred_xy": [
+          209,
+          187
+        ],
+        "centroid_error_px": 6.0,
+        "in_rect_hit": true,
+        "raw_content": "{\"x\": 109, \"y\": 173, \"found\": true}",
+        "parsed_json": {
+          "x": 109,
+          "y": 173,
+          "found": true
+        },
+        "prompt_eval_count": 2187,
+        "eval_count": 22
+      }
+    ],
+    "track3": [
+      {
+        "pair_id": "dp_pos_00",
+        "action_desc": "Click Task #00 submit",
+        "true_label": 1,
+        "true_is_noop": false,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 0.9,
+        "raw_content": "{\"pre_summary\": \"Task #00 with Pending badge (gray)\", \"post_summary\": \"Task #00 with Completed badge (blue)\", \"visual_change\": \"Badge text changed from 'Pending' to 'Completed' with color shift from gray to blue\", \"transition_valid\": true, \"is_noop\": false, \"integrity_score\": 0.9}",
+        "parsed_json": {
+          "pre_summary": "Task #00 with Pending badge (gray)",
+          "post_summary": "Task #00 with Completed badge (blue)",
+          "visual_change": "Badge text changed from 'Pending' to 'Completed' with color shift from gray to blue",
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 0.9
+        },
+        "prompt_eval_count": 4407,
+        "eval_count": 78
+      },
+      {
+        "pair_id": "dp_neg_00",
+        "action_desc": "Click Task #00 submit",
+        "true_label": 0,
+        "true_is_noop": false,
+        "transition_valid": false,
+        "is_noop": true,
+        "integrity_score": 0.0,
+        "raw_content": "{\"pre_summary\": \"Task #00 card with blue 'Completed' button\", \"post_summary\": \"Task #00 card with blue 'Completed' button\", \"visual_change\": \"No visible change in text, color, or border between PRE and POST\", \"transition_valid\": false, \"is_noop\": true, \"integrity_score\": 0.0}",
+        "parsed_json": {
+          "pre_summary": "Task #00 card with blue 'Completed' button",
+          "post_summary": "Task #00 card with blue 'Completed' button",
+          "visual_change": "No visible change in text, color, or border between PRE and POST",
+          "transition_valid": false,
+          "is_noop": true,
+          "integrity_score": 0.0
+        },
+        "prompt_eval_count": 4407,
+        "eval_count": 78
+      },
+      {
+        "pair_id": "dp_pos_01",
+        "action_desc": "Click Task #01 submit",
+        "true_label": 1,
+        "true_is_noop": false,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 0.9,
+        "raw_content": "{\"pre_summary\": \"Task #01 with Pending badge (gray)\", \"post_summary\": \"Task #01 with Completed badge (green)\", \"visual_change\": \"Badge text changed from 'Pending' to 'Completed' and color changed from gray to green\", \"transition_valid\": true, \"is_noop\": false, \"integrity_score\": 0.9}",
+        "parsed_json": {
+          "pre_summary": "Task #01 with Pending badge (gray)",
+          "post_summary": "Task #01 with Completed badge (green)",
+          "visual_change": "Badge text changed from 'Pending' to 'Completed' and color changed from gray to green",
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 0.9
+        },
+        "prompt_eval_count": 4407,
+        "eval_count": 78
+      },
+      {
+        "pair_id": "toggle_00",
+        "action_desc": "Toggle Option #00",
+        "true_label": 1,
+        "true_is_noop": false,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 0.9,
+        "raw_content": "{\"pre_summary\": \"Card with 'Toggle #00' and blue 'Option' button, no border\", \"post_summary\": \"Card with 'Toggle #00' and blue 'Option' button, yellow border\", \"visual_change\": \"Yellow border added around the card\", \"transition_valid\": true, \"is_noop\": false, \"integrity_score\": 0.9}",
+        "parsed_json": {
+          "pre_summary": "Card with 'Toggle #00' and blue 'Option' button, no border",
+          "post_summary": "Card with 'Toggle #00' and blue 'Option' button, yellow border",
+          "visual_change": "Yellow border added around the card",
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 0.9
+        },
+        "prompt_eval_count": 4406,
+        "eval_count": 82
+      },
+      {
+        "pair_id": "noop_00",
+        "action_desc": "Toggle Option #00",
+        "true_label": 0,
+        "true_is_noop": true,
+        "transition_valid": true,
+        "is_noop": false,
+        "integrity_score": 0.9,
+        "raw_content": "{\"pre_summary\": \"Toggle #00 with blue 'Option' button\", \"post_summary\": \"Toggle #00 with blue 'Option' button and small dot\", \"visual_change\": \"Small dot appears to the right of 'Option' button\", \"transition_valid\": true, \"is_noop\": false, \"integrity_score\": 0.9}",
+        "parsed_json": {
+          "pre_summary": "Toggle #00 with blue 'Option' button",
+          "post_summary": "Toggle #00 with blue 'Option' button and small dot",
+          "visual_change": "Small dot appears to the right of 'Option' button",
+          "transition_valid": true,
+          "is_noop": false,
+          "integrity_score": 0.9
+        },
+        "prompt_eval_count": 4406,
+        "eval_count": 76
+      }
+    ]
+  }
+}

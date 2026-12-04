@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "contracts",
+    "crates/l1_tap",
+    "crates/l2_l3_gate",
+    "crates/l4_vision",
+    "crates/h4_mcp",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

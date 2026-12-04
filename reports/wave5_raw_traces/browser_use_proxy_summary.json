@@ -1,0 +1,1 @@
+﻿{"tool_calls_total": 106, "calls_by_tool": {"browser_snapshot": 56, "browser_click": 29, "browser_select_option": 1, "browser_take_screenshot": 10, "browser_mouse_click_xy": 10}, "screenshot_count": 10, "escalation_count": 0, "total_image_bytes": 103426, "latency_ms": {"p50": 30.297, "p95": 1474.117, "p99": 5038.709}, "arm": "browser_use", "playwright_mcp_mode": "upstream_npm"}

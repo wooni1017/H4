@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "h4-ui-fabric"
+version = "0.1.0"
+description = "Python client, Playwright bridge, and browser-use toolkit for the H4 Zero-Token UI Fabric MCP server."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+playwright = ["playwright>=1.40"]
+browser-use = ["browser-use>=0.1", "langchain-core>=0.2"]
+langchain = ["langchain-core>=0.2"]
+dev = ["pytest>=8.0"]
+all = [
+    "playwright>=1.40",
+    "browser-use>=0.1",
+    "langchain-core>=0.2",
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.pytest.ini_options]
+testpaths = ["python/h4_ui_fabric/tests", "harness/tests"]
+pythonpath = ["python", "."]

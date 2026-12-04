@@ -1,0 +1,8 @@
+[package]
+name = "l2_l3_gate"
+version.workspace = true
+edition.workspace = true
+description = "L2 Procedural State Cache & Diff Gate + L3 Pre-Action Atomic Visual-Z Gate"
+
+[dependencies]
+contracts = { path = "../../contracts" }

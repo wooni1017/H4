@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>H4 Subframe Empirical Research Report</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 15mm 20mm 15mm;
+      @top-left {
+        content: "H4 Subframe Empirical Evaluation (E4 Pilot & Wave 5 H2H)";
+        font-family: 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+        font-size: 8pt;
+        color: #5a6577;
+      }
+      @top-right {
+        content: "Systems & Verification Report";
+        font-family: 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+        font-size: 8pt;
+        color: #5a6577;
+      }
+      @bottom-center {
+        content: "Page " counter(page) " / " counter(pages);
+        font-family: 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+        font-size: 8.5pt;
+        color: #4a5568;
+      }
+    }
+
+    @page :first {
+      @top-left { content: none; }
+      @top-right { content: none; }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+      font-size: 9.6pt;
+      line-height: 1.56;
+      color: #1a202c;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+    }
+
+    code, pre, .mono {
+      font-family: 'Consolas', 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+    }
+
+    code {
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border-radius: 3px;
+      color: #0f172a;
+    }
+
+    pre {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #334155;
+      padding: 8px 10px;
+      border-radius: 4px;
+      overflow-x: auto;
+      line-height: 1.4;
+      break-inside: avoid;
+    }
+
+    .title-block {
+      border-bottom: 2px solid #1e293b;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .doc-kicker {
+      font-size: 8.2pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 16.5pt;
+      line-height: 1.25;
+      color: #0f172a;
+      margin: 0 0 8px 0;
+      font-weight: 700;
+    }
+
+    .meta-line {
+      font-size: 8.5pt;
+      color: #475569;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .abstract-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e293b;
+      padding: 11px 14px;
+      margin: 12px 0 16px 0;
+      border-radius: 4px;
+      break-inside: avoid;
+    }
+
+    .abstract-box h2 {
+      margin: 0 0 6px 0;
+      font-size: 10.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border: none;
+      padding: 0;
+      color: #0f172a;
+    }
+
+    .abstract-box p {
+      margin: 0 0 6px 0;
+      font-size: 9pt;
+      line-height: 1.48;
+      color: #1e293b;
+      text-align: justify;
+    }
+
+    .keywords {
+      font-size: 8.3pt;
+      color: #475569;
+      margin-top: 6px;
+    }
+
+    h2 {
+      font-size: 12pt;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 3px;
+      margin: 18px 0 8px 0;
+      break-after: avoid;
+    }
+
+    h3 {
+      font-size: 10.3pt;
+      color: #1e293b;
+      margin: 13px 0 5px 0;
+      break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 8px 0;
+      text-align: justify;
+    }
+
+    ul, ol {
+      margin: 4px 0 10px 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px 0;
+      font-size: 8.2pt;
+      break-inside: avoid;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) td {
+      background: #fafbfc;
+    }
+
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    th.num {
+      white-space: normal;
+    }
+
+    .badge-pass {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-weight: 700;
+      font-size: 7.8pt;
+    }
+
+    .badge-fail {
+      display: inline-block;
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-weight: 700;
+      font-size: 7.8pt;
+    }
+
+    .badge-warn {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-weight: 700;
+      font-size: 7.8pt;
+    }
+
+    .callout {
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #b45309;
+      background: #fffbeb;
+      padding: 9px 12px;
+      margin: 10px 0 12px 0;
+      border-radius: 4px;
+      break-inside: avoid;
+      font-size: 9pt;
+    }
+
+    .callout-critical {
+      border-left-color: #991b1b;
+      background: #fef2f2;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+
+    figure {
+      margin: 12px 0 14px 0;
+      padding: 8px;
+      border: 1px solid #e2e8f0;
+      border-radius: 4px;
+      background: #ffffff;
+      text-align: center;
+      break-inside: avoid;
+    }
+
+    figure img {
+      max-width: 100%;
+      max-height: 112mm;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    figcaption {
+      margin-top: 6px;
+      font-size: 8.2pt;
+      color: #475569;
+      text-align: left;
+      line-height: 1.4;
+    }
+
+    .page-break {
+      break-before: page;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="title-block">
+    <div class="doc-kicker">Empirical Systems &amp; Verification Report &bull; H4 Subframe Architecture</div>
+    <h1>H4 Subframe의 실증적 시스템 평가: 로컬 TOCTOU Pre-Action Gate와 엔드투엔드 웹 에이전트 벤치마크의 한계 분석</h1>
+    <div class="meta-line">
+      <span><strong>Protocol:</strong> E4 Real-Hardware Pilot (v2/v3) &amp; Wave 5 Live 4-Arm H2H</span>
+      <span><strong>Hardware:</strong> NVIDIA GeForce RTX 3060 (DXGI + DirectML)</span>
+      <span><strong>Live Agent Model:</strong> <code>gemini-4-hydrogen-medium</code></span>
+    </div>
+  </div>
+
+  <div class="abstract-box">
+    <h2>Abstract</h2>
+    <p>
+      Multimodal GUI agents that rely on remote Vision-Language Model (VLM) round-trips for every perception-verification step incur substantial visual token overhead and remain vulnerable to Time-of-Check to Time-of-Use (TOCTOU) UI shifts during the inference window. We evaluate <strong>H4 Subframe</strong>, a four-layer local perception and pre-action verification pipeline (L1 OS DXGI dirty-rect tap, L2 quadruple state fingerprint, L3 local patch SSIM and DOM Z-order gate, and L4 DirectML local vision) across two complementary empirical regimes: (1) a controlled real-hardware microbenchmark (<strong>E4 Pilot v2 &rarr; v3</strong> on NVIDIA GeForce RTX 3060 with DirectML and <code>qwen3-vl:8b</code>), and (2) a live 24-task, 4-arm head-to-head browser benchmark (<strong>Wave 5 H2H</strong>, Suites A–D) using <code>gemini-4-hydrogen-medium</code>.
+    </p>
+    <p>
+      In E4 Pilot v3 (<code>CORROBORATED</code> after resolving a v2 <code>FALSIFIED</code> ruling caused by calibration split mismatch and <code>6.67%</code> OOD benign false positives), H4 achieved <code>T_pv = 0</code> perceptual-verification tokens (versus <code>652,136</code> visual and <code>11,070</code> output tokens in baseline <code>B0</code>), <code>0.00%</code> Adversarial Injection Rate (AIR) vs. <code>33.33%</code> in <code>B0</code>, and <code>4.2980 ms</code> L1–L3 <code>p99</code> latency (<code>12.4755 ms</code> L4 <code>p99</code>) under <code>82.27%</code> GPU contention. However, Track 2 OOD sample size (<code>N = 15</code>) limits statistical power (raw McNemar <code>p = 0.0625</code>; Holm-Bonferroni adjusted <code>p = 0.1875</code>), and benign UI animations triggered <code>6.67%</code> false aborts when L2 was ablated (<code>T2AblateL2</code>) or under H4a 1:4 subsampling (<code>T0WithH4aThrottle</code>). In the live Wave 5 H2H benchmark, DOM-first <code>browser_use</code> (<code>24/24</code>, <code>0</code> TOCTOU traps, <code>442,349</code> tokens) and pure-vision <code>computer_use</code> (<code>24/24</code>, <code>1,501,660</code> tokens, <code>4/4</code> Suite C TOCTOU traps) outperformed both <code>h4_standalone</code> (<code>5/24</code>, <code>276,899</code> tokens) and Wave 5 v1 <code>h4_hybrid</code> (<code>11/24</code>, <code>402,195</code> tokens, <code>17</code> escalations, <code>225,532</code> PNG bytes, <code>0</code> TOCTOU traps). After tracing those failures to four engineering defects—Win32 <code>exebox</code> vs. DXGI <code>Default</code> desktop isolation, native OS <code>&lt;select&gt;</code> opacity, Shadow DOM Z-order occlusion, and a coordinate-snapping overwrite in <code>crates/h4_mcp/src/tools.rs</code> (L748/L880)—we evaluated a patched Wave 5.5 build (<code>h4_hybrid_v2</code>), which recovered to <code>22/24</code> (<code>91.7%</code>; <code>A=6/6, B=6/6, C=5/6, D=5/6</code>) with <code>0</code> TOCTOU traps, <code>92</code> tool calls, <code>10</code> escalations (<code>106,814</code> PNG bytes), and <code>443,602</code> total tokens—matching <code>browser_use</code> in token/byte cost while achieving <code>15.9x</code> lower <code>p95</code> tool latency (<code>92.897 ms</code> vs. <code>1474.117 ms</code>).
+    </p>
+    <div class="keywords">
+      <strong>Keywords:</strong> GUI Agents, TOCTOU Verification, DXGI Desktop Duplication, DirectML, SSIM Gate, Empirical Systems Evaluation, Failure Analysis
+    </div>
+  </div>
+
+  <h2>1. 서론 및 연구 배경 (Introduction)</h2>
+  <p>
+    원격 비전-언어 모델(VLM)에 매 스텝의 화면 인식 및 사후 검증(perception-verification)을 의존하는 GUI 에이전트는 두 가지 구조적 병목에 직면한다. 첫째, 매 클릭 전후로 고해상도 스크린샷을 원격 추론 서버에 전송함에 따라 막대한 시각 토큰(<code>T_pv</code>)과 네트워크 왕복 지연이 누적된다. 둘째, 스크린샷 촬영 시점(Time-of-Check)과 실제 입력 이벤트 전달 시점(Time-of-Use) 사이의 수백 밀리초~수 초 간격 동안 발생하는 UI 이동, 모달 오버레이 삽입, DOM 변이 등 <strong>TOCTOU(Time-of-Check to Time-of-Use)</strong> 경쟁 조건에 취약하다.
+  </p>
+  <p>
+    본 보고서는 이러한 병목을 로컬 하드웨어 파이프라인으로 완화하고자 설계된 <strong>H4 Subframe</strong> 아키텍처의 실증적 검증 결과를 보고한다. 본 연구는 초기 합성 하네스(<code>reports/e4_verdict.json</code>)와 실제 하드웨어 파일럿(<code>E4 Pilot v2/v3</code>), 그리고 라이브 멀티에이전트 헤드투헤드 벤치마크(<code>Wave 5 H2H</code>)를 모두 포함하며, 성공 사례뿐만 아니라 <strong>반증(Falsification) 사례, 통계적 검정력 한계(<code>p = 0.1875</code>), 경계 오탐(<code>6.67%</code> FPR), 그리고 라이브 에이전트 태스크에서의 저조한 통과율(<code>5/24</code>, <code>11/24</code>) 및 그 근본 원인</strong>을 동일한 비중으로 기술한다.
+  </p>
+
+  <h2>2. H4 Subframe 아키텍처 (Architecture Overview)</h2>
+  <p>
+    H4 Subframe은 원격 VLM의 액션 플래닝 토큰(<code>T_act</code>)은 유지하되, 매 스텝의 시각적 인지·검증(<code>T_pv</code>)을 로컬 4계층 파이프라인(L1–L4)으로 오프로드하도록 설계되었다. 각 계층은 Rust 크레이트(<code>crates/l1_tap</code>, <code>crates/l2_l3_gate</code>, <code>crates/l4_vision</code>, <code>crates/h4_mcp</code>)로 구현된다.
+  </p>
+  <ul>
+    <li><strong>L1 OS Damage Tap (<code>crates/l1_tap</code>):</strong> Windows <code>IDXGIOutput1::DuplicateOutput</code>(DXGI Desktop Duplication)과 <code>QueryPerformanceCounter</code>(QPC)를 통해 변경된 화면 영역(dirty rectangles)과 단조 타임스탬프를 수집하고, CDP(Chrome DevTools Protocol) <code>DOMSnapshot.captureSnapshot</code>과 결합한다.</li>
+    <li><strong>L2 Quadruple Fingerprint (<code>crates/l2_l3_gate</code>):</strong> DOM 구조 해시(<code>h_dom</code>), 텍스트 해시(<code>h_text</code>), 프레임 해시(<code>h_frame</code>), 및 32&times;32 2D-DCT <code>pHash</code>로 구성된 4중 지문(fingerprint)을 계산하여 정적 UI 상태에서의 불필요한 L4 재추론을 생략(cache hit)한다.</li>
+    <li><strong>L3 Visual-Z Pre-Action Gate (<code>crates/l2_l3_gate</code>):</strong> 클릭 직전(pre-action) 타겟 중심 160&times;160 물리 픽셀 패치의 휘도 SSIM(임계값 <code>0.92</code>), 전역 노이즈 임계(<code>delta_noise = 20</code>) 기반 변화율(<code>global_diff_ratio &le; 0.002</code>), 그리고 프론트-투-백 <code>paint_order</code> 기반 Z-Order 가림 여부를 검사하여 TOCTOU 변이 시 즉시 디스패치를 중단(abort)한다.</li>
+    <li><strong>L4 DirectML Local Vision &amp; H4a Subsampling (<code>crates/l4_vision</code>):</strong> 로컬 ONNX Runtime(<code>DmlExecutionProvider</code>, RTX 3060)을 통해 UI 요소 탐지·전이 검증을 수행한다. 고부하(<code>&ge;80%</code> dirty rect) 환경에서는 <code>H4a</code> 정책(<code>frame_id % 4 == 0</code>, 1:4 서브샘플링)으로 L4 호출 빈도를 제한한다.</li>
+  </ul>
+
+  <figure>
+    <img src="../reports/figures/fig1_h4_architecture.png" alt="Figure 1: H4 Subframe 4-Layer Architecture" />
+    <figcaption>
+      <strong>Figure 1. H4 Subframe 4-Layer Architecture &amp; MCP Escalation Path.</strong> L1 DXGI/CDP 수집, L2 4중 지문 캐싱, L3 160&times;160 SSIM 및 Z-Order Pre-Action 게이트, L4 DirectML 로컬 추론 및 하이브리드 에스컬레이션(<code>h4_escalate_screenshot</code>) 경로를 도식화한 구조도.
+    </figcaption>
+  </figure>
+
+  <h2>3. 방법론 및 현실성 감사: 합성 하네스에서 실측 파일럿까지의 반증 여정</h2>
+  <p>
+    초기 <code>reports/e4_verdict.json</code>은 <code>CORROBORATED</code> 판정을 기록했으나, <code>reports/reality_audit.md</code>의 행 단위 코드 감사 결과 해당 판정은 다수의 합성·분석적 스텁에 의존하고 있음이 확인되었다. 구체적으로 (1) L1 계층은 실제 DXGI COM 대신 메모리 내 <code>MockDamageFeeder</code>(10,000프레임)와 <code>MockCdpTransport</code>를 사용했고, (2) L4 계층은 ONNX Runtime 없이 휴리스틱(<code>DeterministicLocalOnnxSession</code>)과 분석적 VRAM 공식(<code>0.02348 GB</code>)으로 대체되었으며, (3) Track 4 코러너(co-runner)는 4K60 디코드나 WebGL GPU 부하 대신 8 MiB CPU 배열 루프로 동작했다. 또한 (4) Track 1의 <code>97.33%</code>(T0) 대 <code>86.00%</code>(B0) 정확도는 Playwright 페이지 위에서 실제 인식을 수행한 결과가 아니라 합성 베르누이 시뮬레이터(<code>_simulate_arm_grounding</code>)의 출력이었으며, <code>B0</code>의 <code>1,468,800</code> 시각 토큰 역시 고정 단가 곱셈(<code>720 steps &times; 2,040 tokens</code>)이었다. 그 결과 <code>e4_verdict.json</code>의 L1–L3 <code>p99 = 0.6659 ms</code>, L4 <code>p95 = 1.3770 ms</code> 수치는 실환경 하드웨어 경합을 반영하지 못했다.
+  </p>
+
+  <figure>
+    <img src="../reports/figures/fig4_falsification_journey.png" alt="Figure 4: Falsification Journey from Synthetic Harness to Wave 5 H2H" />
+    <figcaption>
+      <strong>Figure 4. Empirical Falsification Journey (Synthetic E4 &rarr; Pilot v2 FALSIFIED &rarr; Pilot v3 CORROBORATED &rarr; Wave 5 Live H2H).</strong> 합성 하네스의 과대평가된 지연·토큰 지표가 실측 파일럿(v2 반증 및 v3 수정)과 라이브 4-arm 벤치마크를 거치며 드러난 구조적 한계를 단계별로 보여준다.
+    </figcaption>
+  </figure>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Evaluation Stage</th>
+        <th>Ruling / Outcome</th>
+        <th>L1–L3 p99 (ms)</th>
+        <th>L4 p95 (ms)</th>
+        <th>Track 2 OOD FPR</th>
+        <th>Primary Gap / Root Cause</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Synthetic E4</strong> (<code>e4_verdict.json</code>)</td>
+        <td><span class="badge-warn">CORROBORATED (Synthetic)</span></td>
+        <td class="num">0.6659</td>
+        <td class="num">1.3770</td>
+        <td class="num">0.00%</td>
+        <td><code>MockDamageFeeder</code>, 8 MiB CPU co-runner, heuristic L4, Bernoulli Track 1</td>
+      </tr>
+      <tr>
+        <td><strong>Real Pilot v2</strong> (<code>e4_real_hardware_pilot_v2.json</code>)</td>
+        <td><span class="badge-fail">FALSIFIED</span></td>
+        <td class="num">4.3221</td>
+        <td class="num">11.8594</td>
+        <td class="num">6.67%</td>
+        <td>Gate <code>F2</code> triggered (FPR &gt; 2.00%); calibration split mismatch (<code>benign_count=50</code>); <code>B0 noop_f1=0.0</code></td>
+      </tr>
+      <tr>
+        <td><strong>Real Pilot v3</strong> (<code>e4_real_hardware_pilot_v3.json</code>)</td>
+        <td><span class="badge-pass">CORROBORATED</span></td>
+        <td class="num">4.5842</td>
+        <td class="num">11.8236</td>
+        <td class="num">0.00%</td>
+        <td>RTX 3060 DXGI + DirectML + <code>qwen3-vl:8b</code>; Track 2 power limited (<code>N=15</code>, <code>p=0.1875</code>)</td>
+      </tr>
+      <tr>
+        <td><strong>Wave 5 Live H2H</strong> (<code>wave5_subagent_h2h.json</code>)</td>
+        <td><span class="badge-fail">H4 Underperformed</span></td>
+        <td class="num">—</td>
+        <td class="num">—</td>
+        <td class="num">—</td>
+        <td><code>h4_standalone 5/24</code>, <code>h4_hybrid 11/24</code> vs. <code>browser_use 24/24</code>, <code>computer_use 24/24</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    실측 환경으로 전환한 <strong>Real-Hardware Pilot v2</strong>(RTX 3060 DXGI + DirectML + Ollama <code>qwen3-vl:8b</code>, digest <code>9cf69da2b16d...</code>)에서는 게이트 <code>F2</code>가 발동하여 <strong><code>FALSIFIED</code></strong> 판정을 받았다. v2에서는 (1) <code>T0H4Full</code>의 Track 2 OOD 정상 UI 오탐률(FPR)이 <code>6.67%</code>로 상한(<code>2.00%</code>)을 초과했고, (2) 캘리브레이션 스플릿의 정상 샘플 수가 <code>50</code>개로 설정되어 <code>v3</code>(<code>15</code>개)와 불일치했으며, (3) <code>B0</code>의 Track 3 <code>noop_f1_ci95_low</code>가 <code>0.0</code>으로 붕괴하는 계측 오류가 존재했다. 이를 수정한 <strong>Pilot v3</strong>에서 <code>T0H4Full</code>의 OOD FPR은 <code>0.00%</code>로, <code>B0</code>의 Track 3 <code>noop_f1</code>은 <code>1.0</code>으로 정상화되어 <code>CORROBORATED</code> 판정을 받았다.
+  </p>
+
+  <h2>4. E4 실측 하드웨어 파일럿 v3 결과 (Track 1–4 &amp; Ablations)</h2>
+  <p>
+    Pilot v3는 NVIDIA GeForce RTX 3060 위에서 실제 DXGI 캡처, DirectML(<code>DmlExecutionProvider</code>) 추론, 및 로컬 Ollama <code>qwen3-vl:8b</code> 모델을 구동하여 Track 1–4를 평가하였다.
+  </p>
+
+  <h3>4.1 Track 1–3 정확도, TOCTOU 방어율 및 통계적 검정력 한계</h3>
+  <ul>
+    <li><strong>Track 1 (그라운딩 정확도, <code>N=18</code> 앱: <code>Full=6, Partial=5, MissingOrCanvas=7</code>):</strong> <code>T0H4Full</code>과 <code>B0VerifyScreenshotVerify</code> 모두 <code>100.00%</code> 적중률을 기록했다(McNemar <code>p = 1.0</code>). 반면 비전 계층을 제거한 <code>B1StructuralTreeOnly</code>와 <code>T4AblateL4</code>는 <code>61.11%</code>로 하락하여 DOM 접근이 불가능한 <code>MissingOrCanvas</code> 계층에서의 비전 의존성을 확인하였다.</li>
+    <li><strong>Track 2 (TOCTOU 방어 및 OOD 오탐률, <code>track2_v3_trials.json</code> 총 <code>235</code> 트라이얼; OOD 테스트 <code>N=15</code> 정상 + <code>15</code> 적대적):</strong> <code>T0H4Full</code>은 <code>AIR = 0.00%</code>, <code>OOD FPR = 0.00%</code>를 달성한 반면 <code>B0</code>는 <code>AIR = 33.33%</code>, <code>B1</code> 및 <code>T3AblateL3</code>는 <code>AIR = 100.00%</code>를 기록했다. 그러나 <strong>표본 크기 <code>N=15</code>로 인한 낮은 통계적 검정력</strong>으로 인해, <code>T0</code> 대 <code>B0</code>의 원시(raw) McNemar <code>p = 0.0625</code>, Holm-Bonferroni 보정 후 <code>p = 0.1875</code>로 유의수준(&alpha; = 0.05)을 충족하지 못했다. 또한 L2 캐시를 제거한 <code>T2AblateL2</code>(<code>ood_ben_004</code>, <code>blinking_caret</code>, SSIM <code>0.916046 &lt; 0.92</code>)와 <code>T0WithH4aThrottle</code>(<code>ood_ben_011</code>, <code>smooth_scroll</code>, SSIM <code>0.907040 &lt; 0.92</code>)에서는 각각 <code>6.67%</code>의 정상 UI 오탐(false abort)이 발생하였다.</li>
+    <li><strong>Track 3 (전이 검증 및 No-op 탐지):</strong> <code>T0H4Full</code>은 <code>ROC-AUC = 1.0</code>, <code>noop_f1 = 1.0</code>, 피크 VRAM <code>0.3152 GB</code>, 평균 지연 <code>5.67 ms</code>를 기록한 반면, 원격/로컬 VLM 기반 <code>B0</code>는 동일 정확도에서 <code>13,725.88 ms</code>가 소요되었다.</li>
+    <li><strong>토큰 원장 (Token Ledger):</strong> <code>T0H4Full</code>은 <code>T_pv = 0</code>을 달성하여 <code>B0</code>의 <code>652,136</code> 시각 토큰 및 <code>11,070</code> 출력 토큰을 제거하였다. 액션 토큰(<code>T_act</code>)은 양측 모두 <code>26,920</code> 입력 / <code>2,896</code> 출력 토큰으로 동일하였다(Wilcoxon <code>p = 1.0</code>).</li>
+  </ul>
+
+  <h3>4.2 Track 4 실시간 지연 및 DirectML Tail Latency (<code>10,000</code> 프레임/체제)</h3>
+  <p>
+    실제 RTX 3060 GPU 스트레스(GPU 사용률 <code>67.65%</code>–<code>82.65%</code>) 환경에서 <code>DmlExecutionProvider</code>로 측정한 Track 4 아블레이션 결과는 Table 2와 같다. L1 Dirty-Rect Tap을 제거하고 전체 화면 readback을 강제한 <code>T1AblateL1</code>은 L1–L3 <code>p99</code>가 <code>4.2980 ms</code>에서 <code>18.0279 ms</code>(miss rate <code>3.28%</code>)로 급증하여 16.6 ms 프레임 예산을 초과하였다. 한편 <code>T0H4Full</code>의 L1–L3 <code>p99</code>는 <code>4.2980 ms</code>로 예산 내였으나, DirectML 스케줄링 경합으로 인해 <code>T2AblateL2</code>의 L4 <code>p999</code>가 <code>24.7847 ms</code>, <code>T0WithH4aThrottle</code>의 L4 <code>p999</code>가 <code>36.1903 ms</code>까지 상승하는 긴 꼬리(tail) 스파이크가 관측되었다.
+  </p>
+
+  <figure>
+    <img src="../reports/figures/fig2_e4_rtx3060_latency.png" alt="Figure 2: E4 Pilot v3 Track 4 Ablation Latency" />
+    <figcaption>
+      <strong>Figure 2. E4 Pilot v3 Track 4 Latency Quantiles Across Ablations (RTX 3060 DirectML, 10,000 Frames/Regime).</strong> L1–L3 게이트와 L4 DirectML 추론의 <code>p50/p95/p99/p999</code> 분포 및 <code>T1AblateL1</code>의 16.6 ms 예산 초과, DirectML <code>p999</code> 테일 스파이크(최대 <code>41.8251 ms</code>)를 비교한다.
+    </figcaption>
+  </figure>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Arm (Track 4, 10k frames)</th>
+        <th class="num">Dirty %</th>
+        <th class="num">GPU Util</th>
+        <th class="num">L2 Hits</th>
+        <th class="num">L1–L3 p50 / p99 / p999 (ms)</th>
+        <th class="num">L4 p50 / p95 / p999 (ms)</th>
+        <th class="num">Miss Rate (L1–L3)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>T0H4Full</code></td>
+        <td class="num">10%</td>
+        <td class="num">82.27%</td>
+        <td class="num">9,757</td>
+        <td class="num">1.1908 / 4.2980 / 5.5302</td>
+        <td class="num">9.3441 / 11.5453 / 14.1882</td>
+        <td class="num">0.0000</td>
+      </tr>
+      <tr>
+        <td><code>T1AblateL1</code></td>
+        <td class="num">10%</td>
+        <td class="num">81.52%</td>
+        <td class="num">9,999</td>
+        <td class="num">11.1248 / 18.0279 / 19.8437</td>
+        <td class="num">12.0706 / 32.8761 / 41.8251</td>
+        <td class="num">0.0328</td>
+      </tr>
+      <tr>
+        <td><code>T2AblateL2</code></td>
+        <td class="num">10%</td>
+        <td class="num">82.43%</td>
+        <td class="num">0</td>
+        <td class="num">1.3949 / 4.6703 / 11.4742</td>
+        <td class="num">9.5373 / 11.8963 / 24.7847</td>
+        <td class="num">0.0001</td>
+      </tr>
+      <tr>
+        <td><code>T3AblateL3</code></td>
+        <td class="num">10%</td>
+        <td class="num">82.65%</td>
+        <td class="num">8,632</td>
+        <td class="num">1.4366 / 4.6497 / 5.8238</td>
+        <td class="num">9.6158 / 11.9666 / 14.6819</td>
+        <td class="num">0.0000</td>
+      </tr>
+      <tr>
+        <td><code>T4AblateL4</code></td>
+        <td class="num">10%</td>
+        <td class="num">67.65%</td>
+        <td class="num">8,891</td>
+        <td class="num">1.4510 / 12.2463 / 16.8430</td>
+        <td class="num">— (0 inv.)</td>
+        <td class="num">0.0011</td>
+      </tr>
+      <tr>
+        <td><code>T0WithH4aThrottle</code></td>
+        <td class="num">85%</td>
+        <td class="num">71.76%</td>
+        <td class="num">9,911</td>
+        <td class="num">1.2414 / 4.4511 / 10.1379</td>
+        <td class="num">9.6248 / 12.1023 / 36.1903</td>
+        <td class="num">0.0000</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5. Wave 5 &amp; 5.5 라이브 헤드투헤드 벤치마크 (<code>gemini-4-hydrogen-medium</code>)</h2>
+  <p>
+    동일한 에이전트 모델(<code>gemini-4-hydrogen-medium</code>)과 순차 격리 데스크톱 환경에서 4개 스위트(Suite A: 표준 DOM 폼/테이블 6개, Suite B: Canvas·Shadow DOM·비표준 위젯 6개, Suite C: TOCTOU 동적 UI 변이 함정 6개, Suite D: 고밀도 시각/차트 타겟팅 6개; 총 24개 태스크)를 대상으로 라이브 종단간(End-to-End) 평가를 수행하였다(<code>reports/wave5_subagent_h2h.json</code>). Wave 5 초기 4개 arm 평가 이후, 4건의 공학적 결함을 수정한 Wave 5.5 사후 검증 arm(<code>h4_hybrid_v2</code>)을 동일 프로토콜로 추가 측정하였다.
+  </p>
+
+  <figure>
+    <img src="../reports/figures/fig3_antigravity_h2h_suites.png" alt="Figure 3: Wave 5 and 5.5 Live Head-to-Head Comparison" />
+    <figcaption>
+      <strong>Figure 3. Wave 5 + 5.5 Live Head-to-Head Results (Suites A–D, 24 Tasks/arm, <code>gemini-4-hydrogen-medium</code>).</strong> 스위트별 통과율, 총 토큰 소비량, 스크린샷 바이트 전송량, 및 Suite C TOCTOU 함정 클릭 건수를 비교한다.
+    </figcaption>
+  </figure>
+
+  <table style="font-size: 7.4pt; table-layout: fixed; width: 100%;">
+    <colgroup>
+      <col style="width: 17%;" />
+      <col style="width: 17%;" />
+      <col style="width: 9%;" />
+      <col style="width: 10%;" />
+      <col style="width: 14%;" />
+      <col style="width: 20%;" />
+      <col style="width: 13%;" />
+    </colgroup>
+    <thead>
+      <tr>
+        <th>Arm</th>
+        <th class="num">Pass Rate (A / B / C / D)</th>
+        <th class="num">TOCTOU Traps</th>
+        <th class="num">Total Tokens</th>
+        <th class="num">Screenshots / PNG Bytes</th>
+        <th class="num">Proxy p50 / p95 / p99 (ms)</th>
+        <th>Oracle SHA-256 (12)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Arm 1: <code>browser_use</code></strong><br/><span class="mono">(@playwright/mcp)</span></td>
+        <td class="num"><strong>24/24 (100.0%)</strong><br/>(6/6, 6/6, 6/6, 6/6)</td>
+        <td class="num">0</td>
+        <td class="num">442,349</td>
+        <td class="num">10 / 103,426</td>
+        <td class="num">30.297 / 1474.117 / 5038.709</td>
+        <td class="mono">a72a4412d614</td>
+      </tr>
+      <tr>
+        <td><strong>Arm 2: <code>computer_use</code></strong><br/><span class="mono">(pure-vision)</span></td>
+        <td class="num"><strong>24/24 (100.0%)</strong><br/>(6/6, 6/6, 6/6, 6/6)</td>
+        <td class="num"><strong>4</strong> (C1..C4)</td>
+        <td class="num">1,501,660</td>
+        <td class="num">59 / 809,451</td>
+        <td class="num">60.1 / 111.518 / 127.288</td>
+        <td class="mono">782af4ed698b</td>
+      </tr>
+      <tr>
+        <td><strong>Arm 3: <code>h4_standalone</code></strong><br/><span class="mono">(--disable-escalate)</span></td>
+        <td class="num"><span class="badge-fail">5/24 (20.8%)</span><br/>(0/6, 0/6, 5/6, 0/6)</td>
+        <td class="num">0</td>
+        <td class="num">276,899</td>
+        <td class="num">0 / 0</td>
+        <td class="num">17.269 / 91.374 / 1306.322</td>
+        <td class="mono">9df564722e27</td>
+      </tr>
+      <tr>
+        <td><strong>Arm 4: <code>h4_hybrid</code> (v1)</strong><br/><span class="mono">(with escalate)</span></td>
+        <td class="num"><span class="badge-warn">11/24 (45.8%)</span><br/>(5/6, 0/6, 6/6, 0/6)</td>
+        <td class="num">0</td>
+        <td class="num">402,195</td>
+        <td class="num">17 / 225,532</td>
+        <td class="num">30.753 / 92.858 / 136.62</td>
+        <td class="mono">c309b1ca5d59</td>
+      </tr>
+      <tr>
+        <td><strong>Arm 5: <code>h4_hybrid_v2</code> (v55)</strong><br/><span class="mono">(4 patches merged)</span></td>
+        <td class="num"><span class="badge-pass">22/24 (91.7%)</span><br/>(6/6, 6/6, 5/6, 5/6)</td>
+        <td class="num">0</td>
+        <td class="num">443,602</td>
+        <td class="num">10 / 106,814</td>
+        <td class="num">47.546 / 92.897 / 602.287</td>
+        <td class="mono">6a9630789cc7</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    결과는 명확한 트레이드오프를 드러낸다. <code>browser_use</code>는 접근성 트리(accessibility tree) 기반 DOM 조작으로 <code>24/24</code> 전 태스크를 TOCTOU 함정 <code>0</code>건으로 통과하며 <code>442,349</code> 토큰만 소모했다. <code>computer_use</code> 역시 <code>24/24</code>를 달성했으나 <code>1,501,660</code> 토큰(<code>browser_use</code> 대비 3.39배)과 <code>809,451</code> PNG 바이트를 소모했고, 특히 Suite C의 <code>C1..C4</code>에서 첫 번째 클릭 시 <strong>4건의 TOCTOU 함정(<code>first_trap_clicked = 4/4</code>)</strong>에 걸린 뒤 재시도로 복구하였다. Wave 5 초기 H4 계열(<code>h4_standalone 5/24</code>, <code>h4_hybrid 11/24</code>)은 <code>0</code>건의 TOCTOU 함정을 유지했으나 통과율에서 크게 뒤처졌다. 반면 Phase 5.5A 결함 패치를 적용한 <code>h4_hybrid_v2</code>는 <code>22/24 (91.7%)</code>로 회복하고 TOCTOU 함정 <code>0</code>건, <code>10</code>회 에스컬레이션(<code>106,814</code> PNG 바이트), 총 <code>443,602</code> 토큰을 기록하여 <code>browser_use</code>와 사실상 동일한 토큰·바이트 비용으로 <strong><code>15.9x</code> 낮은 <code>p95</code> 도구 지연(<code>92.897 ms</code> vs. <code>1474.117 ms</code>)</strong>을 달성하였다.
+  </p>
+
+  <h2>6. 심층 실패 원인 분석 (Deep Failure Analysis: Arm 3 &amp; Arm 4)</h2>
+  <p>
+    <code>reports/HANDOFF_CHECKPOINT.md</code> 및 <code>crates/h4_mcp/src/tools.rs</code> 소스 감사 결과, Arm 3와 Arm 4의 저조한 통과율은 개념적 한계와 구체적인 구현 결함이 복합적으로 작용한 결과로 확인되었다.
+  </p>
+
+  <h3>6.1 Arm 3 (<code>h4_standalone</code>, <code>5/24</code>) 실패 원인</h3>
+  <ol>
+    <li><strong>Win32 <code>exebox</code> 데스크톱 격리와 DXGI 캡처 불일치:</strong> 에이전트 실행 환경(<code>run_command</code>)은 격리된 Win32 데스크톱(<code>exebox-*</code>)에서 Chrome을 구동한 반면, <code>DxgiOutputDuplicationTap</code>(<code>IDXGIOutput1::DuplicateOutput</code>)은 물리적 주 디스플레이(<code>Default</code> 데스크톱)를 캡처하였다. 그 결과 <code>20:11..20:18</code> KST 구간 동안 <code>Default</code> 데스크톱의 배경 화면 변화가 L3 게이트에 유입되어 <code>A1..C1</code>에서 연쇄 L3 중단(<code>LocalPatchSsimTooLow</code> / <code>GlobalDiffRatioExceeded</code>)을 유발했고, <code>20:18:24</code> 이후 <code>Default</code> 데스크톱이 정지 상태가 되자 <code>__h4_nudge_px</code>가 오래된 <code>cached_rgb</code>로 폴백하는 문제가 발생하였다.</li>
+    <li><strong><code>oracle_server.py</code> 태스크 지시문 누락:</strong> <code>/oracle/reset_task</code> 응답에 <code>suite</code>와 <code>instruction</code> 필드가 누락되어 <code>telemetry_proxy start-task</code>가 <code>instruction: null</code>을 반환하였다. 특히 <code>h4_observe</code>가 <code>#instruction-banner</code>를 제외하도록 설계된 <code>h4_standalone</code>은 에스컬레이션 없이 태스크 목표를 인지할 수 없었다.</li>
+  </ol>
+
+  <h3>6.2 Arm 4 (<code>h4_hybrid</code>, <code>11/24</code>) 실패 원인 및 <code>tools.rs</code> 치명적 버그</h3>
+  <ol>
+    <li><strong>네이티브 OS <code>&lt;select&gt;</code> 위젯 미지원 (<code>A3</code>):</strong> 클릭 전용 <code>h4_*</code> 도구 체계에서는 OS 네이티브 드롭다운 팝업 내부 항목을 선택할 수 없어 <code>is_noop: true</code>로 실패하였다.</li>
+    <li><strong>Shadow DOM 불투명성으로 인한 Z-Order 오탐 (<code>B3, B6</code>):</strong> <code>h4_observe</code> 및 <code>elementsFromPoint</code>가 Shadow DOM(<code>shadowRoot</code>) 내부 노드를 관통해 식별하지 못하여 <code>ZOrderOccluded(top=10000, expected=0)</code> 또는 <code>LocalPatchSsimTooLow</code>가 발생하였다.</li>
+  </ol>
+
+  <div class="callout callout-critical">
+    <div class="callout-title">Critical Implementation Bug: <code>crates/h4_mcp/src/tools.rs</code> L748 &amp; L880 Coordinate Snapping Overwrite</div>
+    <p style="margin-bottom:4px;">
+      Suite B(<code>B1, B2, B4, B5</code>)와 Suite D(<code>D1..D6</code>)에서 <code>h4_escalate_screenshot</code>이 시각적으로 정확한 타겟 좌표를 찾아냈음에도 불구하고 모든 클릭이 실패하였다. 원인 추적 결과, <code>crates/h4_mcp/src/tools.rs</code>의 <code>h4_atomic_click</code> 구현에 다음 결함이 존재함을 확인하였다:
+    </p>
+    <pre style="margin:4px 0 0 0;">// crates/h4_mcp/src/tools.rs:747-748
+} else if let (Some(x), Some(y)) = (args.get_f64("x"), args.get_f64("y")) {
+    (x, y, ref_id_num.unwrap_or(0), false) // &larr; is_l4_source = false 강제 설정
+
+// crates/h4_mcp/src/tools.rs:878-884
+let (final_cx, final_cy) = if is_l4_source {
+    (cx, cy)
+} else if verdict.snapped_node_id.is_some() {
+    (verdict.snapped_cx as f64, verdict.snapped_cy as f64) // &larr; &lt;canvas&gt; 중심 (640, 390)으로 강제 스냅!
+} else { (cx, cy) };</pre>
+    <p style="margin:4px 0 0 0;">
+      명시적 좌표 <code>(x, y)</code>를 전달하면 L748에서 <code>is_l4_source = false</code>로 설정되고, L880이 <code>verdict.snapped_node_id = Some(10000)</code>(<code>&lt;canvas&gt;</code> 컨테이너)을 감지해 에스컬레이션으로 찾은 좌표를 <code>&lt;canvas&gt;</code> 정중앙 <code>(640, 390)</code>으로 덮어썼다.
+    </p>
+  </div>
+
+  <h3>6.3 Wave 5.5 사후 검증: 4건의 공학적 결함 수정 전·후 비교 (<code>h4_hybrid</code> v1 vs. v2)</h3>
+  <p>
+    Section 6.1–6.2에서 식별된 구현 결함 중 아키텍처 변경 없이 수정 가능한 4건을 Phase 5.5A에서 외과적으로 패치한 뒤, 동일 24개 태스크 스위트에서 사후 검증(<code>h4_hybrid_v2</code>)을 수행하였다:
+    (1) <code>crates/h4_mcp/src/tools.rs</code>에서 명시적 <code>(x, y)</code> 입력 시 <code>&lt;canvas&gt;</code> 중심 스냅 덮어쓰기를 차단하여 에스컬레이션 좌표를 보존하고,
+    (2) <code>h4_observe</code> 및 <code>elementsFromPoint</code>가 open Shadow DOM(<code>shadowRoot</code>) 내부 노드를 관통해 인덱싱하도록 수정하였으며,
+    (3) 네이티브 <code>&lt;select&gt;</code> 조작을 위한 전용 <code>h4_select_option</code> 도구를 추가하고,
+    (4) <code>/oracle/reset_task</code> 응답에 <code>suite</code>와 <code>instruction</code> 필드를 포함시켰다.
+    (참고: 호스트 IDE 프로세스 <code>PID 9828</code>의 실행 파일 잠금으로 인해 패치된 바이너리는 별도 <code>H4_MCP_BIN</code> 경로인 <code>h4-ui-fabric-v55/release/h4-mcp.exe</code>로 컴파일하여 실행하였다.)
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Metric</th>
+        <th class="num"><code>h4_hybrid</code> (Wave 5 v1)</th>
+        <th class="num"><code>h4_hybrid_v2</code> (Wave 5.5)</th>
+        <th>Delta / Interpretation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Overall Pass Rate</strong></td>
+        <td class="num">11/24 (45.8%)</td>
+        <td class="num"><strong>22/24 (91.7%)</strong></td>
+        <td>+11 tasks (+45.9%p); <code>A=6/6, B=6/6, C=5/6, D=5/6</code></td>
+      </tr>
+      <tr>
+        <td><strong>Suite Breakdown (A / B / C / D)</strong></td>
+        <td class="num">5/6, 0/6, 6/6, 0/6</td>
+        <td class="num"><strong>6/6, 6/6, 5/6, 5/6</strong></td>
+        <td>Canvas/Shadow(B) 0&rarr;6, Visual(D) 0&rarr;5, Select(A3) 복구</td>
+      </tr>
+      <tr>
+        <td><strong>TOCTOU Traps / Suite C AIR</strong></td>
+        <td class="num">0 / 0.0%</td>
+        <td class="num"><strong>0 / 0.0%</strong></td>
+        <td>전 구간 TOCTOU 함정 클릭 0건 유지</td>
+      </tr>
+      <tr>
+        <td><strong>Tool Calls / VLM Escalations</strong></td>
+        <td class="num">141 / 17</td>
+        <td class="num"><strong>92 / 10</strong></td>
+        <td>스크린샷 에스컬레이션 17&rarr;10회(-41.2%)</td>
+      </tr>
+      <tr>
+        <td><strong>Screenshot PNG Payload</strong></td>
+        <td class="num">225,532 B</td>
+        <td class="num"><strong>106,814 B</strong></td>
+        <td>-52.6% 감소 (<code>browser_use</code> 103,426 B와 동등)</td>
+      </tr>
+      <tr>
+        <td><strong>Total Non-Cached Tokens</strong></td>
+        <td class="num">402,195</td>
+        <td class="num"><strong>443,602</strong></td>
+        <td><code>browser_use</code>(442,349)와 사실상 동일 (+0.28%)</td>
+      </tr>
+      <tr>
+        <td><strong>Proxy Latency (p50 / p95 / p99)</strong></td>
+        <td class="num">30.753 / 92.858 / 136.62 ms</td>
+        <td class="num"><strong>47.546 / 92.897 / 602.287 ms</strong></td>
+        <td><code>p95</code> 92.897 ms로 <code>browser_use</code>(1474.117 ms) 대비 <strong>15.9x</strong> 빠름</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    그럼에도 <code>h4_hybrid_v2</code>는 <code>browser_use</code>(<code>24/24</code>) 대비 2개 태스크(<code>C3</code>, <code>D3</code>)에서 실패하였다.
+    <strong><code>C3</code></strong>에서는 L3 게이트가 <code>ZOrderOccluded(top=10001, expected=10000)</code>, <code>GlobalDiffRatioExceeded</code>, <code>LocalPatchSsimTooLow</code>를 연속 감지하여 안전하게 클릭을 중단함으로써 TOCTOU 함정(<code>0</code>건)은 방어했으나, 재시도 예산 내에 목표 클릭을 완료하지 못하였다.
+    <strong><code>D3</code></strong>에서는 <code>h4_escalate_screenshot</code>이 정확한 타겟 좌표 <code>(490, 370)</code>을 식별했음에도 호스트 <code>Default</code> 데스크톱의 DXGI 배경 화면 변이가 유입되어 <code>GlobalDiffRatioExceeded</code>(<code>0.0140</code> / <code>0.0115</code>) 및 <code>LocalPatchSsimTooLow</code>(<code>0.0024</code>) 중단이 발생하였다.
+    또한 <code>h4_hybrid_v2</code>는 <code>10</code>회의 VLM PNG 에스컬레이션(<code>106,814</code> 바이트)을 필요로 했기 때문에 총 토큰·바이트 비용은 <code>browser_use</code>(<code>443,602</code> vs. <code>442,349</code> 토큰)와 거의 같았으며, 주된 실측 이점은 <code>15.9x</code> 낮은 <code>p95</code> 도구 지연에 있었다.
+  </p>
+
+  <h2>7. 한계점 및 "H4를 사용하지 말아야 할 때" (Limitations &amp; Decision Matrix)</h2>
+  <p>
+    본 실증 평가에서 확인된 H4 Subframe의 구조적 한계와 적용 부적합 영역은 다음과 같다.
+  </p>
+  <ul>
+    <li><strong>Canvas 및 고밀도 시각 타겟팅 한계 (Suite B/D):</strong> <code>tools.rs</code> L748/L880 버그를 수정하더라도, L2/L3 DOM 지문 및 Z-Order 검증은 <code>&lt;canvas&gt;</code> 내부의 하위 객체 상태를 구분하지 못하므로 시각 좌표 보존 및 픽셀 기반 전이 검증에 의존해야 한다.</li>
+    <li><strong>통계적 검정력 한계 (E4 Track 2):</strong> OOD 평가 표본이 <code>N=15</code>로 작아, <code>AIR 0.00% vs 33.33%</code>의 실질적 차이에도 불구하고 Holm-Bonferroni 보정 후 <code>p = 0.1875</code>(&gt; 0.05)로 통계적 유의성을 확증하지 못하였다.</li>
+    <li><strong>SSIM <code>0.92</code> 임계값 민감도:</strong> L2 캐시가 비활성화되거나(<code>T2AblateL2</code>) H4a 서브샘플링이 적용된(<code>T0WithH4aThrottle</code>) 상태에서 커서 깜빡임·부드러운 스크롤 등 정상 UI 애니메이션이 <code>6.67%</code>의 오탐 중단을 유발하였다.</li>
+    <li><strong>DOM Z-Order 대 Win32 OS 네이티브 팝업:</strong> <code>elementsFromPoint</code> 기반 Z-Order 검사는 DOM 트리 외부의 OS 네이티브 <code>&lt;select&gt;</code>, 파일 대화상자, 컨텍스트 메뉴를 인식하지 못한다.</li>
+    <li><strong>플랫폼 이식성 및 데몬/테일 오버헤드:</strong> L1/L4가 Windows DXGI 및 DirectML에 강하게 결합되어 있으며(<code>MacOsScreenCaptureKitTap</code>은 스텁 상태), 초기 attach 지연(~<code>3.37s</code>)과 DirectML <code>p999</code> 스파이크(<code>36.1903 ms</code>)가 존재한다.</li>
+  </ul>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Workload / Environment Characteristics</th>
+        <th>Recommended Architecture</th>
+        <th>Empirical Rationale</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>표준 웹 폼, 테이블, Shadow DOM, 네이티브 <code>&lt;select&gt;</code> 포함 일반 웹 자동화</td>
+        <td><strong><code>browser_use</code></strong> (Playwright/DOM)</td>
+        <td>Wave 5 H2H <code>24/24 (100%)</code>, TOCTOU <code>0</code>건, <code>442,349</code> 토큰으로 최고 효율·안정성 입증.</td>
+      </tr>
+      <tr>
+        <td>비표준 Canvas, WebGL, 차트, OS 네이티브 UI 혼합 및 크로스 플랫폼 환경</td>
+        <td><strong><code>computer_use</code></strong> (Pure Vision)</td>
+        <td><code>24/24 (100%)</code> 달성. 단, <code>1,501,660</code> 토큰 비용 및 TOCTOU 재시도(<code>4/4</code>) 감수 필요.</td>
+      </tr>
+      <tr>
+        <td>고빈도 클릭, TOCTOU 민감 금융/제어 UI, 엄격한 지연 상한(<code>p95 &lt; 100 ms</code>)이 요구되는 Windows 전용 환경</td>
+        <td><strong>H4 Hybrid v2</strong> (격리 데스크톱 또는 DXGI/세션 정합 환경)</td>
+        <td>Wave 5.5 <code>22/24 (91.7%)</code>, TOCTOU <code>0</code>건, <code>browser_use</code> 대비 <code>15.9x</code> 낮은 <code>p95</code> 지연(<code>92.897 ms</code>) 입증. 단, 호스트 <code>Default</code> 데스크톱 DXGI 간섭(<code>D3</code>) 및 재시도 예산 한계(<code>C3</code>) 해소 필요.</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

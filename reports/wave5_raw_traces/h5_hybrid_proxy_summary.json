@@ -1,0 +1,19 @@
+﻿{
+    "tool_calls_total":  113,
+    "calls_by_tool":  {
+                          "h4_attach":  1,
+                          "h4_observe":  54,
+                          "h4_atomic_click":  47,
+                          "h4_select_option":  1,
+                          "h4_escalate_screenshot":  10
+                      },
+    "screenshot_count":  10,
+    "escalation_count":  10,
+    "total_image_bytes":  99066,
+    "latency_ms":  {
+                       "p50":  47.697,
+                       "p95":  304.835,
+                       "p99":  771.769
+                   },
+    "arm":  "h5_hybrid"
+}

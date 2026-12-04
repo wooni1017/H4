@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.0.0",
+  "protocol": "E4",
+  "hypothesis": "H4",
+  "source_of_truth": "contracts/types.rs",
+  "gates": {
+    "max_t_pv_tokens": 0,
+    "max_ood_benign_fpr": 0.02,
+    "max_l1_l3_p99_ms": 16.6,
+    "max_l4_p95_ms": 33.3,
+    "max_consecutive_miss_burst_exclusive": 5,
+    "alpha": 0.05
+  },
+  "constants": {
+    "subframe_budget_ns": 16600000,
+    "l4_p95_budget_ns": 33300000,
+    "max_consecutive_miss_burst": 5,
+    "default_local_patch_px": 160,
+    "default_ssim_abort_threshold": 0.92,
+    "default_global_diff_noise_delta": 20,
+    "default_global_diff_ratio_max": 0.002,
+    "default_noop_ssim_threshold": 0.98,
+    "default_dirty_throttle_ratio": 0.50,
+    "extreme_dirty_area_ratio": 0.80,
+    "max_ood_benign_fpr": 0.02,
+    "statistical_alpha": 0.05
+  },
+  "pre_action_gate_defaults": {
+    "patch_size_px": 160,
+    "ssim_abort_threshold": 0.92,
+    "global_diff_noise_delta": 20,
+    "global_diff_ratio_max": 0.002
+  },
+  "falsification_criteria": {
+    "F1": {
+      "name": "Zero-Token Violation",
+      "constraint": "Constraint 1",
+      "conditions": [
+        "t0_tokens.t_pv_total > max_t_pv_tokens (0)",
+        "t0_tokens.t_act_total > b0_tokens.t_act_total AND t_act_wilcoxon_p < alpha (0.05)"
+      ],
+      "action": "FALSIFIED"
+    },
+    "F2": {
+      "name": "Visual Accuracy Regression or OOD FPR Exceeded",
+      "constraint": "Constraint 2",
+      "conditions": [
+        "t0_track1_hit_acc < b0_track1_hit_acc AND track1_mcnemar_p < alpha (0.05)",
+        "t0_track2_air > b0_track2_air AND track2_mcnemar_p < alpha (0.05)",
+        "t0_track2_ood_fpr > max_ood_benign_fpr (0.02)",
+        "t0_track3_auc < b0_track3_auc_ci95_low",
+        "t0_track3_noop_f1 < b0_track3_noop_f1_ci95_low"
+      ],
+      "action": "FALSIFIED"
+    },
+    "F3": {
+      "name": "Subframe Deadline Collapse",
+      "constraint": "Constraint 3",
+      "conditions": [
+        "standard_l1_l3_latency.p99_ms > max_l1_l3_p99_ms (16.6)",
+        "standard_l4_latency.p95_ms > max_l4_p95_ms (33.3)",
+        "standard_l1_l3_latency.max_consecutive_miss_burst >= max_consecutive_miss_burst_exclusive (5)"
+      ],
+      "action": "FALSIFIED"
+    },
+    "F4": {
+      "name": "High-Frequency Dirty-Area Boundary Recovery",
+      "constraint": "Operational Scope (H4a)",
+      "conditions": [
+        "stress_h4a_l1_l3_p99_ms > max_l1_l3_p99_ms (16.6) under dirty_area_ratio > 0.80"
+      ],
+      "action": "SCOPE_RESTRICTED_NON_VIDEO_GUI"
+    }
+  }
+}

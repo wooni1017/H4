@@ -1,0 +1,15 @@
+[package]
+name = "h4_mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "h4-mcp"
+path = "src/main.rs"
+
+[dependencies]
+contracts = { path = "../../contracts" }
+l1_tap = { path = "../l1_tap" }
+l2_l3_gate = { path = "../l2_l3_gate" }
+l4_vision = { path = "../l4_vision" }

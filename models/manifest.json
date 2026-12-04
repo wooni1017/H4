@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.1",
+  "ort_directml_nuget": "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime.directml/1.24.4/microsoft.ml.onnxruntime.directml.1.24.4.nupkg",
+  "dlls": {
+    "onnxruntime.dll": "e7eedec6a6f26dc39dc948276a75ef6d2bee3fff944d874ceed0bbd3b97bff40",
+    "onnxruntime_providers_shared.dll": "265c8daf29637cb259cac8be9f08f2cd45f3883f0f0e4949cbfddd5b4cbec3b6",
+    "DirectML.dll": "9c9e6d822561c6c41b90e6994b3e8857cf1d66dbfb1e0c4c799c7c89b4e92da1"
+  },
+  "ocr_vocab": {
+    "file": "ppocr_keys_v1.txt",
+    "sha256": "a1c84d9bdb9ab29043c58896224d32941783eb821629618416dcb08f12886492",
+    "size_bytes": 26250,
+    "provenance": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/main/ppocr/utils/ppocr_keys_v1.txt"
+  },
+  "models": {
+    "ui_detector": {
+      "file": "ui_detector.onnx",
+      "sha256": "d86ea503f3393f89f5a6ff6d4aec30971ec0f22d319d9ab8d22f7464f9352d0c",
+      "size_bytes": 13839561,
+      "opset": 17,
+      "inputs": [
+        {
+          "name": "image",
+          "shape": [
+            1,
+            3,
+            320,
+            320
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "boxes",
+          "shape": [
+            1,
+            3234,
+            4
+          ],
+          "type": "tensor(float)"
+        },
+        {
+          "name": "scores",
+          "shape": [
+            1,
+            3234,
+            91
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "smoke_output_shapes": [
+        [
+          1,
+          3234,
+          4
+        ],
+        [
+          1,
+          3234,
+          91
+        ]
+      ],
+      "provenance": "torchvision.models.detection.ssdlite320_mobilenet_v3_large (SSDLite320_MobileNet_V3_Large_Weights.DEFAULT, COCO pretrained; drop-in replaceable with YOLOv8/v11 UI ONNX)"
+    },
+    "text_det": {
+      "file": "text_det.onnx",
+      "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+      "size_bytes": 4745517,
+      "opset": 12,
+      "inputs": [
+        {
+          "name": "x",
+          "shape": [
+            "p2o.DynamicDimension.0",
+            3,
+            "p2o.DynamicDimension.1",
+            "p2o.DynamicDimension.2"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "sigmoid_0.tmp_0",
+          "shape": [
+            "p2o.DynamicDimension.3",
+            1,
+            "p2o.DynamicDimension.4",
+            "p2o.DynamicDimension.5"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "smoke_output_shapes": [
+        [
+          1,
+          1,
+          320,
+          320
+        ]
+      ],
+      "provenance": "https://huggingface.co/SWHL/RapidOCR/resolve/main/PP-OCRv4/ch_PP-OCRv4_det_infer.onnx"
+    },
+    "text_ocr": {
+      "file": "text_ocr.onnx",
+      "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+      "size_bytes": 10857958,
+      "opset": 12,
+      "inputs": [
+        {
+          "name": "x",
+          "shape": [
+            "p2o.DynamicDimension.0",
+            3,
+            "?",
+            "p2o.DynamicDimension.1"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "softmax_11.tmp_0",
+          "shape": [
+            "p2o.DynamicDimension.2",
+            "p2o.DynamicDimension.3",
+            6625
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "smoke_output_shapes": [
+        [
+          1,
+          40,
+          6625
+        ]
+      ],
+      "provenance": "https://huggingface.co/SWHL/RapidOCR/resolve/main/PP-OCRv4/ch_PP-OCRv4_rec_infer.onnx"
+    },
+    "siamese_embed": {
+      "file": "siamese_embed.onnx",
+      "sha256": "a1b1d37df5e3ff9cc826390bf13246039146e0ed56e3ab9b155b8cdce3c7771e",
+      "size_bytes": 3717427,
+      "opset": 17,
+      "inputs": [
+        {
+          "name": "image",
+          "shape": [
+            1,
+            3,
+            224,
+            224
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "embedding",
+          "shape": [
+            1,
+            576
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "smoke_output_shapes": [
+        [
+          1,
+          576
+        ]
+      ],
+      "provenance": "torchvision.models.mobilenet_v3_small (MobileNet_V3_Small_Weights.DEFAULT, ImageNet1K pretrained)"
+    }
+  }
+}

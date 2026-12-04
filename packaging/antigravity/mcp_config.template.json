@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "h4-subframe-ui": {
+      "command": "{{H4_BINARY_PATH}}",
+      "args": [],
+      "env": {
+        "H4_MODELS_DIR": "{{H4_MODELS_DIR}}",
+        "H4_CDP_URL": "{{H4_CDP_URL}}"
+      }
+    }
+  }
+}
